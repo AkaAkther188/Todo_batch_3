@@ -44,7 +44,7 @@ def create(request):
     
     if request.method == "POST":
         
-        form = TodoForm(request.POST)
+        form = TodoForm(request.POST, request.FILES)
         if form.is_valid():
             form.save()
             messages.success(request, "Add Items successfully")

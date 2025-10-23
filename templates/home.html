@@ -24,6 +24,13 @@
     {% for items in data %}
         <li>id : {{items.id}}</li>
         <li>title : {{items.title}}</li>
+    {% if items.image %}
+        <br>
+        <img src="{{ items.image.url }}" 
+        </br>
+    {% else %}
+        <li>No image available</li>
+    {% endif %}
         <li>describtion: {{ items.describtion }}</li>
         <li>create at: {{ items.creat_at }}</li>
         <br/>
