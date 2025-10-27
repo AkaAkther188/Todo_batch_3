@@ -1,11 +1,13 @@
 from django.urls import path
-from .views import create, get_all, about , update , delete ,home ,about , get_data_by_id
+from .views import create, get_all, about , update , delete , home ,about , get_data_by_id, base
 
 
 urlpatterns = [
     path("add-items/", create , name="add-items"),
     path("get-all/", get_all, name="get-all"),
     path("home/", home, name="home"),
+    
+    path("base/", base, name="base"),
     path("about/", about, name="about"),
     path("delete/<int:id>/", delete, name="delete" ),
     path("items/<int:id>/", get_data_by_id, name="get_data_by_id" ),
